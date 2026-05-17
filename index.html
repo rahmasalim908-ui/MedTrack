@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Med Track - النظام الطبي الذكي</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="logo.svg.png" alt="Med Track Logo" style="width: 80px; height: auto; object-fit: contain; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));">
+            Med Track
+        </div>
+        <ul>
+            <li><a href="index.HTML" class="active">الرئيسية</a></li>
+            <li><a href="#services">الخدمات</a></li>
+        </ul>
+        <div style="display: flex; gap: 15px; align-items: center;">
+            <button class="theme-switch" onclick="toggleTheme()">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <a href="pages/login.html" class="btn">تسجيل الدخول <i class="fa-solid fa-arrow-right-to-bracket"></i></a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>نظام طبي ذكي متكامل للمستشفيات والعيادات</h1>
+            <p>إدارة سلسة للبيانات الطبية، تواصل فعّال بين الأطباء والمرضى، وحجز المواعيد إلكترونياً لضمان تجربة صحية أفضل وأسرع.</p>
+            <div style="display: flex; gap: 15px;">
+                <a href="pages/login.html" class="btn">تسجيل الدخول <i class="fa-solid fa-arrow-right-to-bracket"></i></a>
+                <a href="#services" class="btn btn-outline">اكتشف خدماتنا</a>
+            </div>
+        </div>
+        <img src="logo.svg.png" alt="Med Track System Logo" class="hero-img" style="max-width: 550px; width: 100%; object-fit: contain; filter: drop-shadow(0px 10px 20px rgba(10, 124, 255, 0.2)); animation: float 4s ease-in-out infinite;">
+    </section>
+
+    <div style="padding: 0 5%;">
+        <div class="stats-wrapper">
+            <div class="stat-box">
+                <h2 id="patientsCount">0</h2>
+                <p>مريض مستفيد</p>
+            </div>
+            <div class="stat-box">
+                <h2 id="doctorsCount">0</h2>
+                <p>طبيب متخصص</p>
+            </div>
+            <div class="stat-box">
+                <h2 id="appointmentsCount">0</h2>
+                <p>حجز ناجح</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="section" id="services">
+        <h2 class="section-title">خدمات النظام</h2>
+        <div class="grid-container">
+            <div class="card">
+                <div class="icon"><i class="fa-solid fa-laptop-medical"></i></div>
+                <h3>الملف الطبي الذكي</h3>
+                <p>ملف متكامل يحتوي على تاريخك المرضي، التحاليل، والأشعة للوصول السريع والآمن.</p>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fa-solid fa-calendar-check"></i></div>
+                <h3>الحجز الإلكتروني</h3>
+                <p>احجز موعدك مع طبيبك المفضل بسهولة دون الحاجة للانتظار في المستشفى.</p>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fa-solid fa-user-doctor"></i></div>
+                <h3>تواصل مباشر</h3>
+                <p>تحدث مع طبيبك مباشرة عبر النظام، أرسل التحاليل، واحصل على الاستشارة.</p>
+            </div>
+            
+            <!-- New Services added per user request -->
+            <div class="card">
+                <div class="icon"><i class="fa-solid fa-file-waveform"></i></div>
+                <h3>مزامنة الأشعة والتحاليل</h3>
+                <p>إمكانية رفع الأشعة والتحاليل وعرضها فوراً على الطبيب، مع قيام المستشفى برفع نتائجك تلقائياً في سجلك.</p>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fa-solid fa-file-prescription"></i></div>
+                <h3>الروشتات الإلكترونية</h3>
+                <p>إصدار وكتابة روشتات دقيقة للمريض تصل إلى حسابه فوراً مع تنبيهات بأوقات الجرعات.</p>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fa-solid fa-stethoscope"></i></div>
+                <h3>استشارات طبية عن بعد</h3>
+                <p>عمل استشارة طبية سريعة عبر شات مخصص وتفاعلي مع طبيبك المعالج لتشخيص حالتك ومتابعتها.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <footer>
+        <h3 style="color:white">Med Track</h3>
+        <p style="color:#aaa">جميع الحقوق محفوظة © 2026 - نظام الإدارة الطبية الذكي</p>
+    </footer>
+
+    <!-- Emergency Call Button -->
+    <a href="tel:997" class="emergency-btn" title="اتصال بالطوارئ والاسعاف">
+        <i class="fa-solid fa-truck-medical"></i>
+        <span class="emergency-text">طوارئ / إسعاف</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
